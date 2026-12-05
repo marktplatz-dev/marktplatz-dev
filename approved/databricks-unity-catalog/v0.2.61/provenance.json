@@ -1,0 +1,10 @@
+{
+  "id": "databricks-unity-catalog",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-unity-catalog",
+  "version": "v0.2.61",
+  "sha": "1e40436027cfd6bb62556845f417e42bd5f596bc",
+  "contentHash": "sha256-92833bbcf39a8ec6573e7ea49a439ad8d57967767238835ca1b16b6c68b8ef62",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2026-12-05T13:41:49.894Z"
+}

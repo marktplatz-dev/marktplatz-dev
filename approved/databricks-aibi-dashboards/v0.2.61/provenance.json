@@ -1,0 +1,10 @@
+{
+  "id": "databricks-aibi-dashboards",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-aibi-dashboards",
+  "version": "v0.2.61",
+  "sha": "1e40436027cfd6bb62556845f417e42bd5f596bc",
+  "contentHash": "sha256-a044784340bf5b4987d566c8f0b1bf6b6c41552459de74185ad0e4712b95ba1f",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2026-12-05T13:41:48.105Z"
+}

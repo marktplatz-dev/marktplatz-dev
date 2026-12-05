@@ -1,0 +1,10 @@
+{
+  "id": "databricks-dabs",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-dabs",
+  "version": "v0.2.61",
+  "sha": "1e40436027cfd6bb62556845f417e42bd5f596bc",
+  "contentHash": "sha256-18d9e138cf25ff6827dfeb39c44e049ddd61247c66164ef274781d06e17aaaa3",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2026-12-05T13:41:48.402Z"
+}
