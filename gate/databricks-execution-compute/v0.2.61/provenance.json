@@ -1,0 +1,11 @@
+{
+  "id": "databricks-execution-compute",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-execution-compute",
+  "version": "v0.2.61",
+  "sha": "1e40436027cfd6bb62556845f417e42bd5f596bc",
+  "contentHash": "sha256-7e6176dfff84a9bbfa239d1a9fb5098672fd46492a2fccf18dbd3fbcd18b8c92",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2026-12-05T13:41:48.706Z",
+  "description": "Execute code and manage compute on Databricks: run Python/Scala/SQL/R via serverless, classic, or interactive clusters, and create/resize/delete clusters and SQL warehouses."
+}

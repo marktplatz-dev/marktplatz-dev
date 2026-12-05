@@ -1,0 +1,10 @@
+{
+  "id": "databricks-dbsql",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-dbsql",
+  "version": "v0.2.61",
+  "sha": "1e40436027cfd6bb62556845f417e42bd5f596bc",
+  "contentHash": "sha256-2f52aacbd6c11ccd8f3cab50217cdc5c39241d735d33cf9f2b652b515b513472",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2026-12-05T13:41:48.550Z"
+}

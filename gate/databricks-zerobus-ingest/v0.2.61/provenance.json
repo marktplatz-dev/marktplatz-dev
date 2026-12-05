@@ -1,0 +1,11 @@
+{
+  "id": "databricks-zerobus-ingest",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-zerobus-ingest",
+  "version": "v0.2.61",
+  "sha": "1e40436027cfd6bb62556845f417e42bd5f596bc",
+  "contentHash": "sha256-1d7c5393e1be6e599b1b0cba1d62cd10ca2c1e0ea8ad629e330afd98837b61e5",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2026-12-05T13:41:50.132Z",
+  "description": "Push records from apps, services, devices, or scripts directly into Unity Catalog Delta tables with Zerobus Ingest: SDKs (Python, TypeScript, Go, Java, Rust, C++, .NET), REST, OTLP, MQTT, Arrow Flight, or Apache Kafka-compatible producer APIs, with no message bus to run. Use to stream events, telemetry, logs, IoT data, CDC, or columnar batches into Databricks in near real time; connect existing collectors and log shippers (OpenTelemetry, Debezium, Vector, Telegraf, Cribl); replace a message bus that only feeds the lakehouse; or debug Zerobus auth, schema, throughput, or delivery issues."
+}

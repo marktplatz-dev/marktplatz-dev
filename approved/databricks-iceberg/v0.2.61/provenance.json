@@ -1,0 +1,10 @@
+{
+  "id": "databricks-iceberg",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-iceberg",
+  "version": "v0.2.61",
+  "sha": "1e40436027cfd6bb62556845f417e42bd5f596bc",
+  "contentHash": "sha256-42f0c529c708be33689e37f3376ecbaf3a65f6f65be08905af1a4716ce76faca",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2026-12-05T13:41:48.841Z"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "databricks-setup-local",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-setup-local",
+  "version": "v0.2.61",
+  "sha": "1e40436027cfd6bb62556845f417e42bd5f596bc",
+  "contentHash": "sha256-ca528b09ed961a1cf8883aa3504c5d7f8ad34b8d04ae464261c367bd2dc875f8",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2026-12-05T13:41:49.672Z"
+}

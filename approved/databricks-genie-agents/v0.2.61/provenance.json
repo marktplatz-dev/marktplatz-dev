@@ -1,0 +1,10 @@
+{
+  "id": "databricks-genie-agents",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-genie-agents",
+  "version": "v0.2.61",
+  "sha": "1e40436027cfd6bb62556845f417e42bd5f596bc",
+  "contentHash": "sha256-bfe944991c97e1cef2d64910ab684bb24673033d29372bbe016ddaa67d252f4c",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2026-12-05T13:41:48.767Z"
+}
