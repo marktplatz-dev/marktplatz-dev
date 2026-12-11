@@ -1,0 +1,10 @@
+{
+  "id": "databricks-model-serving",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-model-serving",
+  "version": "v0.2.69",
+  "sha": "fb18bf510485b5f7b9d0b8c9956c33da3fc397df",
+  "contentHash": "sha256-3fd41035807206359265117fb36265b07af9dc25868ef907e9e6e74a486e5c35",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2026-12-11T21:16:33.940Z"
+}
