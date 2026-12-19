@@ -1,0 +1,11 @@
+{
+  "id": "databricks-python-sdk",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-python-sdk",
+  "version": "v0.2.73",
+  "sha": "be3d63652d5eb42da856acd925858cec15d5d089",
+  "contentHash": "sha256-42cf178a387bc6c11001cb594acfc1c079c15291fbbb66b0e6b9758a88b20fee",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2026-12-19T10:24:06.352Z",
+  "description": "Databricks development guidance including Python SDK, Databricks Connect, CLI, and REST API. Use when working with databricks-sdk, databricks-connect, or Databricks APIs."
+}

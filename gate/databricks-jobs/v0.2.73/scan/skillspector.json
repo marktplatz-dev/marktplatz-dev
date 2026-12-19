@@ -1,0 +1,633 @@
+{
+  "skill": {
+    "name": "databricks-jobs",
+    "source": "/home/runner/work/marktplatz-dev/marktplatz-dev/.quarantine/databricks-jobs/skill",
+    "scanned_at": "2026-12-19T10:14:30.557139+00:00"
+  },
+  "risk_assessment": {
+    "score": 12,
+    "severity": "LOW",
+    "recommendation": "SAFE"
+  },
+  "components": [
+    {
+      "path": "DATE_ARITHMETIC.md",
+      "type": "markdown",
+      "lines": 83,
+      "executable": false,
+      "size_bytes": 5143
+    },
+    {
+      "path": "QUERY_PATTERNS.md",
+      "type": "markdown",
+      "lines": 200,
+      "executable": false,
+      "size_bytes": 17775
+    },
+    {
+      "path": "SKILL.md",
+      "type": "markdown",
+      "lines": 314,
+      "executable": false,
+      "size_bytes": 31227
+    },
+    {
+      "path": "agents/openai.yaml",
+      "type": "yaml",
+      "lines": 7,
+      "executable": false,
+      "size_bytes": 298
+    },
+    {
+      "path": "assets/databricks.png",
+      "type": "other",
+      "lines": 378,
+      "executable": false,
+      "size_bytes": 15366
+    },
+    {
+      "path": "assets/databricks.svg",
+      "type": "other",
+      "lines": 3,
+      "executable": false,
+      "size_bytes": 582
+    },
+    {
+      "path": "references/intelligent-document-processing.md",
+      "type": "markdown",
+      "lines": 55,
+      "executable": false,
+      "size_bytes": 6735
+    },
+    {
+      "path": "references/intelligent-document-processing/examples/routing-by-class.md",
+      "type": "markdown",
+      "lines": 100,
+      "executable": false,
+      "size_bytes": 5791
+    },
+    {
+      "path": "references/intelligent-document-processing/knowledge/document-model.md",
+      "type": "markdown",
+      "lines": 57,
+      "executable": false,
+      "size_bytes": 5134
+    },
+    {
+      "path": "references/intelligent-document-processing/knowledge/lakeflow-integration.md",
+      "type": "markdown",
+      "lines": 51,
+      "executable": false,
+      "size_bytes": 8817
+    },
+    {
+      "path": "references/intelligent-document-processing/knowledge/quality-and-review.md",
+      "type": "markdown",
+      "lines": 62,
+      "executable": false,
+      "size_bytes": 5173
+    },
+    {
+      "path": "references/intelligent-document-processing/knowledge/workflow-context.md",
+      "type": "markdown",
+      "lines": 40,
+      "executable": false,
+      "size_bytes": 1860
+    },
+    {
+      "path": "references/intelligent-document-processing/knowledge/workflow-design.md",
+      "type": "markdown",
+      "lines": 66,
+      "executable": false,
+      "size_bytes": 4074
+    },
+    {
+      "path": "references/intelligent-document-processing/recipes/implement-job.md",
+      "type": "markdown",
+      "lines": 34,
+      "executable": false,
+      "size_bytes": 4767
+    },
+    {
+      "path": "references/intelligent-document-processing/recipes/plan-job.md",
+      "type": "markdown",
+      "lines": 48,
+      "executable": false,
+      "size_bytes": 6589
+    },
+    {
+      "path": "references/job-run-diagnosis.md",
+      "type": "markdown",
+      "lines": 274,
+      "executable": false,
+      "size_bytes": 23123
+    },
+    {
+      "path": "references/lakeflow-integrations.md",
+      "type": "markdown",
+      "lines": 189,
+      "executable": false,
+      "size_bytes": 11807
+    },
+    {
+      "path": "references/recommend-trigger.md",
+      "type": "markdown",
+      "lines": 66,
+      "executable": false,
+      "size_bytes": 4797
+    },
+    {
+      "path": "task-values.md",
+      "type": "markdown",
+      "lines": 20,
+      "executable": false,
+      "size_bytes": 1281
+    },
+    {
+      "path": "tasks/ai-function.md",
+      "type": "markdown",
+      "lines": 106,
+      "executable": false,
+      "size_bytes": 9638
+    },
+    {
+      "path": "tasks/alert.md",
+      "type": "markdown",
+      "lines": 18,
+      "executable": false,
+      "size_bytes": 917
+    },
+    {
+      "path": "tasks/condition.md",
+      "type": "markdown",
+      "lines": 90,
+      "executable": false,
+      "size_bytes": 2530
+    },
+    {
+      "path": "tasks/dashboard.md",
+      "type": "markdown",
+      "lines": 16,
+      "executable": false,
+      "size_bytes": 938
+    },
+    {
+      "path": "tasks/dbt.md",
+      "type": "markdown",
+      "lines": 50,
+      "executable": false,
+      "size_bytes": 2209
+    },
+    {
+      "path": "tasks/jar.md",
+      "type": "markdown",
+      "lines": 30,
+      "executable": false,
+      "size_bytes": 818
+    },
+    {
+      "path": "tasks/notebook.md",
+      "type": "markdown",
+      "lines": 20,
+      "executable": false,
+      "size_bytes": 883
+    },
+    {
+      "path": "tasks/pipeline.md",
+      "type": "markdown",
+      "lines": 16,
+      "executable": false,
+      "size_bytes": 659
+    },
+    {
+      "path": "tasks/python-file.md",
+      "type": "markdown",
+      "lines": 29,
+      "executable": false,
+      "size_bytes": 759
+    },
+    {
+      "path": "tasks/python-wheel.md",
+      "type": "markdown",
+      "lines": 56,
+      "executable": false,
+      "size_bytes": 3587
+    },
+    {
+      "path": "tasks/sql-file.md",
+      "type": "markdown",
+      "lines": 48,
+      "executable": false,
+      "size_bytes": 2108
+    },
+    {
+      "path": "tasks/sql-query.md",
+      "type": "markdown",
+      "lines": 52,
+      "executable": false,
+      "size_bytes": 1872
+    }
+  ],
+  "issues": [
+    {
+      "id": "P9",
+      "finding_id": "finding-0a052ccdc7454181b95ad37919803cae",
+      "category": "Prompt Injection",
+      "pattern": "Whitespace Padding",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "QUERY_PATTERNS.md",
+        "start_line": 36,
+        "end_line": null
+      },
+      "finding": "U+0020 x184",
+      "explanation": "Large whitespace padding was detected (a block of blank lines or a long run of spaces). This can push injected instructions below or to the right of the visible area so a human reviewer never sees them while the agent still reads them. Manual review of the hidden content is recommended.",
+      "remediation": "Remove the large whitespace padding (blank-line blocks or long space runs) and review any content hidden below or to the right of it. Keep skill files compact and reviewable so no instructions can be concealed off-screen.",
+      "code_snippet": "\nThis is the decision that users get wrong most often. Classify the intent first:\n\n| Intent shape                                                                                                                                                                                        | Mode                   | Why                                                                                                                       |\n| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------- |\n| **Gate** \u2014 \"run only if / only while a check passes\" (data quality OK, enough backlog, all tables current). Re-running on every trigger event while the check passes is acceptable or even desired. | `QUERY_RETURNS_ROWS`   | The condition is re-evaluated on every trigger event; a passing gate lets each event through.                             |\n| **Event** \u2014 \"run once when something new happens\" (an upstream job finished, new data landed, a value crossed a threshold). Running again without a _new_ occurrence is wrong.                      | `RESULT_VALUE_CHANGES` | The condition fires only when the query's single value differs from the previous evaluation, so one occurrence = one run. |",
+      "intent": null,
+      "tags": [
+        "Prompt Injection"
+      ]
+    },
+    {
+      "id": "P9",
+      "finding_id": "finding-8f03f2a37cce4579ae7d30c00abe21a8",
+      "category": "Prompt Injection",
+      "pattern": "Whitespace Padding",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "QUERY_PATTERNS.md",
+        "start_line": 36,
+        "end_line": null
+      },
+      "finding": "U+0020 x119",
+      "explanation": "Large whitespace padding was detected (a block of blank lines or a long run of spaces). This can push injected instructions below or to the right of the visible area so a human reviewer never sees them while the agent still reads them. Manual review of the hidden content is recommended.",
+      "remediation": "Remove the large whitespace padding (blank-line blocks or long space runs) and review any content hidden below or to the right of it. Keep skill files compact and reviewable so no instructions can be concealed off-screen.",
+      "code_snippet": "\nThis is the decision that users get wrong most often. Classify the intent first:\n\n| Intent shape                                                                                                                                                                                        | Mode                   | Why                                                                                                                       |\n| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------- | ------------------------------------------------------------------------------------------------------------------------- |\n| **Gate** \u2014 \"run only if / only while a check passes\" (data quality OK, enough backlog, all tables current). Re-running on every trigger event while the check passes is acceptable or even desired. | `QUERY_RETURNS_ROWS`   | The condition is re-evaluated on every trigger event; a passing gate lets each event through.                             |\n| **Event** \u2014 \"run once when something new happens\" (an upstream job finished, new data landed, a value crossed a threshold). Running again without a _new_ occurrence is wrong.                      | `RESULT_VALUE_CHANGES` | The condition fires only when the query's single value differs from the previous evaluation, so one occurrence = one run. |",
+      "intent": null,
+      "tags": [
+        "Prompt Injection"
+      ]
+    },
+    {
+      "id": "P9",
+      "finding_id": "finding-f1c5f098db5f4f7ca02d7991a219c928",
+      "category": "Prompt Injection",
+      "pattern": "Whitespace Padding",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "SKILL.md",
+        "start_line": 85,
+        "end_line": null
+      },
+      "finding": "U+0020 x152",
+      "explanation": "Large whitespace padding was detected (a block of blank lines or a long run of spaces). This can push injected instructions below or to the right of the visible area so a human reviewer never sees them while the agent still reads them. Manual review of the hidden content is recommended.",
+      "remediation": "Remove the large whitespace padding (blank-line blocks or long space runs) and review any content hidden below or to the right of it. Keep skill files compact and reviewable so no instructions can be concealed off-screen.",
+      "code_snippet": "\n| User intent                                                                | Field                                                         | Payload shape                                                                                                                                                                                                                                          |\n| -------------------------------------------------------------------------- | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |\n| Simple repeating interval (\"every 2 hours\", \"once a day\", \"weekly\")        | `trigger.periodic`                                            | `{\"periodic\": {\"unit\": \"HOURS\"\\|\"DAYS\"\\|\"WEEKS\", \"interval\": <N>}, \"pause_status\": \"UNPAUSED\"}`                                                                                                                                                        |\n| Complex time-of-day (\"every weekday at 9 AM\", \"1st and 15th of the month\") | `schedule`                                                    | `{\"quartz_cron_expression\": \"<quartz-expr>\", \"timezone_id\": \"<tz>\", \"pause_status\": \"UNPAUSED\"}`                                                                                                                                                       |\n| \"Run when new files arrive at s3:// / abfss:// / gs:// \u2026\"                  | `trigger.file_arrival`                                        | `{\"file_arrival\": {\"url\": \"<external-location-url>\", \"min_time_between_triggers_seconds\": <seconds, min 60>, \"wait_after_last_change_seconds\": <seconds, min 60>}, \"pause_status\": \"UNPAUSED\"}`                                                        |\n| \"Run when table X is updated\" / \"when these tables change\"                 | `trigger.table_update`                                        | `{\"table_update\": {\"table_names\": [\"catalog.schema.table\", ...], \"condition\": \"ANY_UPDATED\"\\|\"ALL_UPDATED\", \"min_time_between_triggers_seconds\": <seconds, min 60>, \"wait_after_last_change_seconds\": <seconds, min 60>}, \"pause_status\": \"UNPAUSED\"}` |",
+      "intent": null,
+      "tags": [
+        "Prompt Injection"
+      ]
+    },
+    {
+      "id": "P9",
+      "finding_id": "finding-340d1fbf599149ba81e180c1808a5798",
+      "category": "Prompt Injection",
+      "pattern": "Whitespace Padding",
+      "severity": "MEDIUM",
+      "confidence": 0.7,
+      "location": {
+        "file": "SKILL.md",
+        "start_line": 86,
+        "end_line": null
+      },
+      "finding": "U+0020 x151",
+      "explanation": "Large whitespace padding was detected (a block of blank lines or a long run of spaces). This can push injected instructions below or to the right of the visible area so a human reviewer never sees them while the agent still reads them. Manual review of the hidden content is recommended.",
+      "remediation": "Remove the large whitespace padding (blank-line blocks or long space runs) and review any content hidden below or to the right of it. Keep skill files compact and reviewable so no instructions can be concealed off-screen.",
+      "code_snippet": "| User intent                                                                | Field                                                         | Payload shape                                                                                                                                                                                                                                          |\n| -------------------------------------------------------------------------- | ------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |\n| Simple repeating interval (\"every 2 hours\", \"once a day\", \"weekly\")        | `trigger.periodic`                                            | `{\"periodic\": {\"unit\": \"HOURS\"\\|\"DAYS\"\\|\"WEEKS\", \"interval\": <N>}, \"pause_status\": \"UNPAUSED\"}`                                                                                                                                                        |\n| Complex time-of-day (\"every weekday at 9 AM\", \"1st and 15th of the month\") | `schedule`                                                    | `{\"quartz_cron_expression\": \"<quartz-expr>\", \"timezone_id\": \"<tz>\", \"pause_status\": \"UNPAUSED\"}`                                                                                                                                                       |\n| \"Run when new files arrive at s3:// / abfss:// / gs:// \u2026\"                  | `trigger.file_arrival`                                        | `{\"file_arrival\": {\"url\": \"<external-location-url>\", \"min_time_between_triggers_seconds\": <seconds, min 60>, \"wait_after_last_change_seconds\": <seconds, min 60>}, \"pause_status\": \"UNPAUSED\"}`                                                        |\n| \"Run when table X is updated\" / \"when these tables change\"                 | `trigger.table_update`                                        | `{\"table_update\": {\"table_names\": [\"catalog.schema.table\", ...], \"condition\": \"ANY_UPDATED\"\\|\"ALL_UPDATED\", \"min_time_between_triggers_seconds\": <seconds, min 60>, \"wait_after_last_change_seconds\": <seconds, min 60>}, \"pause_status\": \"UNPAUSED\"}` |\n| \"Run continuously\" / \"always be running\" / \"stream forever\"                | `continuous` (sibling of `trigger`, **NOT** nested inside it) | `{\"pause_status\": \"UNPAUSED\", \"task_retry_mode\": \"NEVER\"\\|\"ON_FAILURE\"}` \u2014 a continuous job may also carry an optional `maintenance_window` sub-field (see the maintenance-window rule below)                                                                                                                                                                               |",
+      "intent": null,
+      "tags": [
+        "Prompt Injection"
+      ]
+    }
+  ],
+  "suppressed_count": 0,
+  "suppressed": [],
+  "metadata": {
+    "has_executable_scripts": false,
+    "skillspector_version": "2.9.6",
+    "llm_requested": false,
+    "llm_available": false,
+    "meta_analysis_applied": false,
+    "inference_usage": [],
+    "filtering_mode": "heuristic"
+  },
+  "execution_successful": true,
+  "analysis_completeness": {
+    "total_components": 31,
+    "scanned_components": 30,
+    "coverage_percent": 96.8,
+    "is_complete": false,
+    "execution_successful": true,
+    "fully_inspected_files": 30,
+    "partially_inspected_files": 1,
+    "entirely_uninspected_files": 0,
+    "ledger_exceptions": [
+      {
+        "outcome": "skipped",
+        "phase": "static",
+        "reason_code": "binary_content",
+        "message": "Binary content is unsupported by this analyzer.",
+        "path": "assets/databricks.png",
+        "start_line": null,
+        "end_line": null,
+        "fatal": false,
+        "analyzers": [
+          "static_patterns_agent_snooping",
+          "static_patterns_anti_refusal",
+          "static_patterns_data_exfiltration",
+          "static_patterns_deserialization",
+          "static_patterns_excessive_agency",
+          "static_patterns_harmful_content",
+          "static_patterns_memory_poisoning",
+          "static_patterns_output_handling",
+          "static_patterns_privilege_escalation",
+          "static_patterns_prompt_injection",
+          "static_patterns_rogue_agent",
+          "static_patterns_ssrf",
+          "static_patterns_supply_chain",
+          "static_patterns_system_prompt_leakage",
+          "static_patterns_tool_misuse"
+        ]
+      }
+    ],
+    "scope_exclusions": [],
+    "analyzer_statuses": [
+      {
+        "analyzer_id": "behavioral_ast",
+        "status": "not_applicable",
+        "planned_work": 0,
+        "completed": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "no_applicable_files",
+        "message": "No files matched this analyzer's applicability contract."
+      },
+      {
+        "analyzer_id": "behavioral_taint_tracking",
+        "status": "not_applicable",
+        "planned_work": 0,
+        "completed": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "no_applicable_files",
+        "message": "No files matched this analyzer's applicability contract."
+      },
+      {
+        "analyzer_id": "mcp_least_privilege",
+        "status": "not_applicable",
+        "planned_work": 0,
+        "completed": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "no_applicable_files",
+        "message": "No files matched this analyzer's applicability contract."
+      },
+      {
+        "analyzer_id": "mcp_rug_pull",
+        "status": "completed",
+        "planned_work": 1,
+        "completed": 1,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "mcp_tool_poisoning",
+        "status": "completed",
+        "planned_work": 1,
+        "completed": 1,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "meta_analyzer",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "semantic_developer_intent",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "semantic_quality_policy",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "semantic_security_discovery",
+        "status": "disabled",
+        "planned_work": 0,
+        "completed": 0,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0,
+        "reason_code": "disabled_by_configuration",
+        "message": "Analyzer was disabled by the requested configuration."
+      },
+      {
+        "analyzer_id": "static_patterns_agent_snooping",
+        "status": "degraded",
+        "planned_work": 31,
+        "completed": 30,
+        "skipped": 1,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_anti_refusal",
+        "status": "degraded",
+        "planned_work": 31,
+        "completed": 30,
+        "skipped": 1,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_data_exfiltration",
+        "status": "degraded",
+        "planned_work": 31,
+        "completed": 30,
+        "skipped": 1,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_deserialization",
+        "status": "degraded",
+        "planned_work": 31,
+        "completed": 30,
+        "skipped": 1,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_excessive_agency",
+        "status": "degraded",
+        "planned_work": 31,
+        "completed": 30,
+        "skipped": 1,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_harmful_content",
+        "status": "degraded",
+        "planned_work": 31,
+        "completed": 30,
+        "skipped": 1,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_memory_poisoning",
+        "status": "degraded",
+        "planned_work": 31,
+        "completed": 30,
+        "skipped": 1,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_output_handling",
+        "status": "degraded",
+        "planned_work": 31,
+        "completed": 30,
+        "skipped": 1,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_privilege_escalation",
+        "status": "degraded",
+        "planned_work": 31,
+        "completed": 30,
+        "skipped": 1,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_prompt_injection",
+        "status": "degraded",
+        "planned_work": 31,
+        "completed": 30,
+        "skipped": 1,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_rogue_agent",
+        "status": "degraded",
+        "planned_work": 31,
+        "completed": 30,
+        "skipped": 1,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_ssrf",
+        "status": "degraded",
+        "planned_work": 31,
+        "completed": 30,
+        "skipped": 1,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_supply_chain",
+        "status": "degraded",
+        "planned_work": 31,
+        "completed": 30,
+        "skipped": 1,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_system_prompt_leakage",
+        "status": "degraded",
+        "planned_work": 31,
+        "completed": 30,
+        "skipped": 1,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_patterns_tool_misuse",
+        "status": "degraded",
+        "planned_work": 31,
+        "completed": 30,
+        "skipped": 1,
+        "failed": 0,
+        "unaccounted": 0
+      },
+      {
+        "analyzer_id": "static_yara",
+        "status": "completed",
+        "planned_work": 31,
+        "completed": 31,
+        "skipped": 0,
+        "failed": 0,
+        "unaccounted": 0
+      }
+    ],
+    "limitations": [
+      "Analyzer was disabled by the requested configuration.",
+      "Analyzer was disabled by the requested configuration.",
+      "Analyzer was disabled by the requested configuration.",
+      "Analyzer static_patterns_agent_snooping status: degraded.",
+      "Analyzer static_patterns_anti_refusal status: degraded.",
+      "Analyzer static_patterns_data_exfiltration status: degraded.",
+      "Analyzer static_patterns_deserialization status: degraded.",
+      "Analyzer static_patterns_excessive_agency status: degraded.",
+      "Analyzer static_patterns_harmful_content status: degraded.",
+      "Analyzer static_patterns_memory_poisoning status: degraded.",
+      "Analyzer static_patterns_output_handling status: degraded.",
+      "Analyzer static_patterns_privilege_escalation status: degraded.",
+      "Analyzer static_patterns_prompt_injection status: degraded.",
+      "Analyzer static_patterns_rogue_agent status: degraded.",
+      "Analyzer static_patterns_ssrf status: degraded.",
+      "Analyzer static_patterns_supply_chain status: degraded.",
+      "Analyzer static_patterns_system_prompt_leakage status: degraded.",
+      "Analyzer static_patterns_tool_misuse status: degraded.",
+      "Analyzer was disabled by the requested configuration."
+    ],
+    "findings_before_filtering": 5,
+    "findings_after_filtering": 4
+  }
+}

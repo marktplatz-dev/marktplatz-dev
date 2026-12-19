@@ -1,0 +1,10 @@
+{
+  "id": "databricks-app-design",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-app-design",
+  "version": "v0.2.73",
+  "sha": "be3d63652d5eb42da856acd925858cec15d5d089",
+  "contentHash": "sha256-5f592040bb8bf99ee90181e0a31ea21658a031da141732ec46713694523e1e62",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2026-12-19T10:24:04.640Z"
+}

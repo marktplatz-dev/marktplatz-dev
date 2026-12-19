@@ -1,0 +1,11 @@
+{
+  "id": "impeccable",
+  "repo": "pbakaus/impeccable",
+  "path": "plugin/skills/impeccable",
+  "version": "skill-v4.13.19",
+  "sha": "6df22262fda8ad18dafced5b4f5ab5c77c5250e3",
+  "contentHash": "sha256-de903fd8db485da525be32a0ad5554f48efaa2d144625e7b602f079cb9dda613",
+  "license": "Apache-2.0",
+  "promotedAt": "2026-12-19T10:24:07.641Z",
+  "description": "Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md)."
+}

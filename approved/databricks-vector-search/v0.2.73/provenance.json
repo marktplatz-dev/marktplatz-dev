@@ -1,0 +1,10 @@
+{
+  "id": "databricks-vector-search",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-vector-search",
+  "version": "v0.2.73",
+  "sha": "be3d63652d5eb42da856acd925858cec15d5d089",
+  "contentHash": "sha256-eb7cc163b0410d9418dc8de8c1fcc3c71d8e9a745dc16480bdc4a9f98c12468d",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2026-12-19T10:24:06.999Z"
+}
