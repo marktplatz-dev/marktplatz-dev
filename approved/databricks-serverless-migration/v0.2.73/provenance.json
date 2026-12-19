@@ -1,0 +1,10 @@
+{
+  "id": "databricks-serverless-migration",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-serverless-migration",
+  "version": "v0.2.73",
+  "sha": "be3d63652d5eb42da856acd925858cec15d5d089",
+  "contentHash": "sha256-3573a437d9cbc9a5f7e82ac2c95757c79f1c7ea2550fb0d2023b28e91f83e2cb",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2026-12-19T10:24:06.430Z"
+}
