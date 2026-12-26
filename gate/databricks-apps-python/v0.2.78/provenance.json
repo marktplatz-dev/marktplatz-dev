@@ -1,0 +1,11 @@
+{
+  "id": "databricks-apps-python",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-apps-python",
+  "version": "v0.2.78",
+  "sha": "c61d17f5a939328dc0bb4befd66920cd5146ff22",
+  "contentHash": "sha256-d20a7214a76b979956a4dbbe516bddbcfdc49de844fe6770d454d3bcb6d465f3",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2026-12-26T11:20:09.469Z",
+  "description": "Python backend for Databricks Apps — FastAPI (default), Flask, Dash, Streamlit, Gradio, Reflex. **Default for a new Databricks App is `databricks-apps` (AppKit — Node/TypeScript/React) — reach for it first.** Use this skill only when the user asks for a Python backend, extends an existing Python app, or the team is Python-only. Covers OAuth auth, app resources, SQL warehouse and Lakebase connectivity, foundation-model / model-serving APIs (via `databricks-python-sdk`), AI Search (Vector Search) queries (via `databricks-vector-search`), and deployment via CLI or DABs."
+}

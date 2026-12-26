@@ -1,0 +1,11 @@
+{
+  "id": "databricks-core",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-core",
+  "version": "v0.2.78",
+  "sha": "c61d17f5a939328dc0bb4befd66920cd5146ff22",
+  "contentHash": "sha256-7ce1f4e4592b27adb25a7f4a9f614fca0ec79fdf504163376a4c86a1249cff77",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2026-12-26T11:20:09.583Z",
+  "description": "Databricks CLI operations and the parent/entry-point skill for Databricks CLI use: authentication, profile selection, and bundles. Load this first for CLI, auth, profile, and bundle tasks, then load the matching product skill. For finding or exploring data, answering questions about the data, or generating SQL, load the databricks-data-discovery skill (it routes to Genie One). Contains up-to-date guidelines for Databricks-related CLI tasks."
+}

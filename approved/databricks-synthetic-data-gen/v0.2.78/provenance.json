@@ -1,0 +1,10 @@
+{
+  "id": "databricks-synthetic-data-gen",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-synthetic-data-gen",
+  "version": "v0.2.78",
+  "sha": "c61d17f5a939328dc0bb4befd66920cd5146ff22",
+  "contentHash": "sha256-571899cb12ca0e8c90ed4da7143e7d63728e92806388a0e9feba38fe4f18329e",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2026-12-26T11:20:10.642Z"
+}

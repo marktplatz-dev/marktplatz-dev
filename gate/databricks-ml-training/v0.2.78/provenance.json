@@ -1,0 +1,11 @@
+{
+  "id": "databricks-ml-training",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-ml-training",
+  "version": "v0.2.78",
+  "sha": "c61d17f5a939328dc0bb4befd66920cd5146ff22",
+  "contentHash": "sha256-29867254e05da071a71081f906bd7259866bfeb02494cfa1b77f6af03f1314ac",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2026-12-26T11:20:10.238Z",
+  "description": "Train ML models on Databricks and build real-time ML end to end: classification, regression and deep learning (XGBoost, scikit-learn, LightGBM, PyTorch) with Optuna or a grid search, @prod/@challenger aliases, batch scoring (spark_udf, fe.score_batch), custom PyFunc and ResponsesAgent (LangGraph) models; Feature Store and Feature Views (create_feature, time windows, point-in-time create_training_set, materialize_features to offline and Lakebase online stores, streaming features, Feature Serving); real-time predictions with automatic feature lookup (references/realtime-serving.md). Not for endpoint ops (databricks-model-serving) or MLflow evaluation (databricks-mlflow-evaluation)."
+}
