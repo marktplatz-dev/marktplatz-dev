@@ -1,0 +1,10 @@
+{
+  "id": "databricks-metric-views",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-metric-views",
+  "version": "v0.2.78",
+  "sha": "c61d17f5a939328dc0bb4befd66920cd5146ff22",
+  "contentHash": "sha256-7c13591bbd946d94b4414e173c681378511137a23cf2d52fbce3d022510e6b83",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2026-12-26T11:20:10.171Z"
+}

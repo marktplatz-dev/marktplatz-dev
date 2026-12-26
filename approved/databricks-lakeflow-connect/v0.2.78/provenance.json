@@ -1,0 +1,10 @@
+{
+  "id": "databricks-lakeflow-connect",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-lakeflow-connect",
+  "version": "v0.2.78",
+  "sha": "c61d17f5a939328dc0bb4befd66920cd5146ff22",
+  "contentHash": "sha256-c8e28ac51c229d110c3d3be786fdfce7a160e4e33e36680ae884ca1fa6ca8a12",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2026-12-26T11:20:10.110Z"
+}
