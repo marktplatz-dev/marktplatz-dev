@@ -1,0 +1,11 @@
+{
+  "id": "databricks-python-sdk",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-python-sdk",
+  "version": "v0.2.82",
+  "sha": "19aed08cae5e66dccb96082384ccd0ea3bf200c3",
+  "contentHash": "sha256-5844fd523766353dd1fc30f90bc18cf7a9a81dced6c674a7cccd673ebb2f82ea",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2027-01-02T11:50:47.362Z",
+  "description": "Databricks development guidance including Python SDK, Databricks Connect, CLI, and REST API. Use when writing code with databricks-sdk, databricks-connect, or Databricks APIs. To run code now and see its result (Databricks Connect, a one-off serverless run, an interactive cluster), use databricks-execution-compute; to set up a local Python environment, use databricks-setup-local."
+}

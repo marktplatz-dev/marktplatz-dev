@@ -1,0 +1,11 @@
+{
+  "id": "databricks-apps",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-apps",
+  "version": "v0.2.82",
+  "sha": "19aed08cae5e66dccb96082384ccd0ea3bf200c3",
+  "contentHash": "sha256-0b051f70f695fe8cab683a4481074afebfd1e93e86c75db678dfdf7694a747a7",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2027-01-02T11:50:46.337Z",
+  "description": "Build and change apps on the Databricks Apps platform (AppKit): data apps, analytics tools, custom interactive visualizations, and changes to an existing AppKit app (package.json uses @databricks/appkit), such as a page, form, chart, table or query, type checks, review and deploy. Chooses data access (analytics or Lakebase synced tables) before scaffolding. Invoke BEFORE implementation. For a Python app (FastAPI, Flask, Dash, Streamlit, Gradio), use databricks-apps-python. A plain \"create a dashboard\" request is an AI/BI dashboard → use databricks-aibi-dashboards."
+}

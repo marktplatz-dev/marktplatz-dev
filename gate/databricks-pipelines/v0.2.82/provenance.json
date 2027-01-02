@@ -1,0 +1,11 @@
+{
+  "id": "databricks-pipelines",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-pipelines",
+  "version": "v0.2.82",
+  "sha": "19aed08cae5e66dccb96082384ccd0ea3bf200c3",
+  "contentHash": "sha256-0f0354ea1a257e1c44378280d5865b2a55ea865c9e162540fb71d4c3181dc82a",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2027-01-02T11:50:47.303Z",
+  "description": "Spark Declarative Pipelines (formerly DLT) in Python or SQL: streaming tables, materialized views, expectations, Auto CDC, Auto Loader, pipeline settings, continuous mode through Jobs schedules, run-as, parameters, rewind, sinks, ForEachBatch, append flows, cluster keys, streaming state, dedup and windowed aggregations, and migration from legacy DLT. Also file ingestion from volumes, cloud storage, SFTP, Google Drive, SharePoint or OneDrive; document parsing; run history and health; debugging failed, slow or flaky updates; dbt or Informatica migration; authoring, deploying, verifying and publishing community connectors; Python unit tests and notebook refactoring."
+}

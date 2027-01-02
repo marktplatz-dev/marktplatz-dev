@@ -1,0 +1,10 @@
+{
+  "id": "databricks-unstructured-pdf-generation",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-unstructured-pdf-generation",
+  "version": "v0.2.82",
+  "sha": "19aed08cae5e66dccb96082384ccd0ea3bf200c3",
+  "contentHash": "sha256-fcfc7a3320213c60649efce2152ecc53d81dcfa523518444c28ef10776958560",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2027-01-02T11:50:47.721Z"
+}

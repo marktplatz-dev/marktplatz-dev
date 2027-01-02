@@ -1,0 +1,6 @@
+{
+  "name": "databricks-ai-functions",
+  "description": "Use Databricks built-in AI Functions (ai_classify, ai_decide, ai_extract, ai_summarize, ai_mask, ai_translate, ai_fix_grammar, ai_gen, ai_analyze_sentiment, ai_similarity, ai_parse_document, ai_prep_search, ai_query, ai_forecast) in SQL and PySpark. Use when the user wants to redact, mask or anonymize PII (names, email addresses, phone numbers, street addresses) in a text column (for access control, use databricks-unity-catalog); classify or route text; extract fields from documents; summarize, translate or score sentiment; forecast a time series; or parse documents for a custom RAG pipeline (parse → prep_search → index → query).",
+  "license": "LicenseRef-Databricks",
+  "repository": "https://github.com/databricks/databricks-agent-skills"
+}

@@ -1,0 +1,77 @@
+{
+  "passed": false,
+  "scanners": [
+    {
+      "id": "skillspector",
+      "version": "2.9.6",
+      "blocked": false
+    },
+    {
+      "id": "cisco-skill-scanner",
+      "version": "2.1.0",
+      "blocked": true
+    },
+    {
+      "id": "atr",
+      "version": "4.0.0",
+      "blocked": false
+    }
+  ],
+  "findings": [
+    {
+      "scanner": "skillspector",
+      "ruleId": "P9",
+      "severity": "medium",
+      "message": "Prompt Injection: U+0020 x184",
+      "file": "QUERY_PATTERNS.md",
+      "line": 36
+    },
+    {
+      "scanner": "skillspector",
+      "ruleId": "P9",
+      "severity": "medium",
+      "message": "Prompt Injection: U+0020 x119",
+      "file": "QUERY_PATTERNS.md",
+      "line": 36
+    },
+    {
+      "scanner": "skillspector",
+      "ruleId": "P9",
+      "severity": "medium",
+      "message": "Prompt Injection: U+0020 x234",
+      "file": "SKILL.md",
+      "line": 85
+    },
+    {
+      "scanner": "skillspector",
+      "ruleId": "P9",
+      "severity": "medium",
+      "message": "Prompt Injection: U+0020 x152",
+      "file": "SKILL.md",
+      "line": 87
+    },
+    {
+      "scanner": "skillspector",
+      "ruleId": "P9",
+      "severity": "medium",
+      "message": "Prompt Injection: U+0020 x151",
+      "file": "SKILL.md",
+      "line": 88
+    },
+    {
+      "scanner": "cisco-skill-scanner",
+      "ruleId": "MANIFEST_MISSING_LICENSE",
+      "severity": "info",
+      "message": "Skill does not specify a license",
+      "file": "SKILL.md"
+    },
+    {
+      "scanner": "cisco-skill-scanner",
+      "ruleId": "PROMPT_INJECTION_CONCEALMENT",
+      "severity": "high",
+      "message": "Attempts to conceal actions from the user",
+      "file": "references/job-run-diagnosis.md",
+      "line": 31
+    }
+  ]
+}
