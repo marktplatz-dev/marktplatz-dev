@@ -1,0 +1,10 @@
+{
+  "id": "databricks-data-discovery",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-data-discovery",
+  "version": "v0.2.82",
+  "sha": "19aed08cae5e66dccb96082384ccd0ea3bf200c3",
+  "contentHash": "sha256-bb8a07d2f1e6cd02b56ae39a94119a0dccf7cf532aced00ec889601cc89b731f",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2027-01-02T11:50:46.508Z"
+}

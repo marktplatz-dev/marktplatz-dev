@@ -1,0 +1,10 @@
+{
+  "id": "databricks-mlflow-evaluation",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-mlflow-evaluation",
+  "version": "v0.2.82",
+  "sha": "19aed08cae5e66dccb96082384ccd0ea3bf200c3",
+  "contentHash": "sha256-3b374818e3a9b7101709d6192f045d23dd31b1eb31be3ad9a054ef691661dfc2",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2027-01-02T11:50:47.173Z"
+}

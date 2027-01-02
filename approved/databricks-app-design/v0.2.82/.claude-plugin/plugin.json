@@ -1,0 +1,6 @@
+{
+  "name": "databricks-app-design",
+  "description": "Design the UX of data screens in custom-code Databricks Apps (AppKit/React): KPI pages, reports, charts, tables and Genie/chat data assistants. Use when building, planning, changing or reviewing such a page: layout, semantic color, loading/empty/error states, IBCS notation, misleading numbers, trust in AI results. Use it alongside databricks-apps for any chart, table, KPI, report or Genie/chat surface. A plain \"create a dashboard\" request is an AI/BI dashboard → use databricks-aibi-dashboards. Not for non-data frontend (forms, settings, auth), scaffolding or deploy (→ databricks-apps).",
+  "license": "LicenseRef-Databricks",
+  "repository": "https://github.com/databricks/databricks-agent-skills"
+}

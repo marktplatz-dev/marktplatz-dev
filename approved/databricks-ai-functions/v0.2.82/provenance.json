@@ -1,0 +1,10 @@
+{
+  "id": "databricks-ai-functions",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-ai-functions",
+  "version": "v0.2.82",
+  "sha": "19aed08cae5e66dccb96082384ccd0ea3bf200c3",
+  "contentHash": "sha256-57f25ad97ea1d3db0eb643eedcefc2c18f3329459d69f2f688e4a920b6993f84",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2027-01-02T11:50:46.087Z"
+}

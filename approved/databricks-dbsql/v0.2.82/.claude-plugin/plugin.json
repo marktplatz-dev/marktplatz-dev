@@ -1,0 +1,6 @@
+{
+  "name": "databricks-dbsql",
+  "description": "Databricks SQL (DBSQL) advanced features and SQL warehouses. This skill MUST be invoked when the user mentions DBSQL, a SQL warehouse, SQL scripting, stored procedures (CALL), materialized views (CREATE MATERIALIZED VIEW), the pipe operator (|>), geospatial SQL (H3, ST_), collation (COLLATE), http_request, remote_query, read_files, Lakehouse Federation, recursive CTEs (WITH RECURSIVE), multi-statement transactions, or temp tables and temporary views; also for SQL best practices and data modeling on Databricks. For ai_query, ai_classify, ai_extract and the other ai_* functions, use databricks-ai-functions.",
+  "license": "LicenseRef-Databricks",
+  "repository": "https://github.com/databricks/databricks-agent-skills"
+}

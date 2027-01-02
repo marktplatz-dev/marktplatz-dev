@@ -1,0 +1,11 @@
+{
+  "id": "databricks-lakebase",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-lakebase",
+  "version": "v0.2.82",
+  "sha": "19aed08cae5e66dccb96082384ccd0ea3bf200c3",
+  "contentHash": "sha256-522237bd8c026205b5f061f401ca33932608b1fae25acec53e13e11b9205917d",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2027-01-02T11:50:46.945Z",
+  "description": "Databricks Lakebase Postgres: projects, scaling, connectivity, Lakebase synced tables, and Data API. Use when asked about Lakebase databases, OLTP storage, or connecting apps to Postgres on Databricks."
+}

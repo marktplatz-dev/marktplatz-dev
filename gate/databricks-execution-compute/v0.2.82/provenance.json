@@ -1,0 +1,11 @@
+{
+  "id": "databricks-execution-compute",
+  "repo": "databricks/databricks-agent-skills",
+  "path": "skills/databricks-execution-compute",
+  "version": "v0.2.82",
+  "sha": "19aed08cae5e66dccb96082384ccd0ea3bf200c3",
+  "contentHash": "sha256-08062001d4d6fbe2935a3cfb011ae305d61ce8075eeefaf9c2dc335907d50cf6",
+  "license": "LicenseRef-Databricks",
+  "promotedAt": "2027-01-02T11:50:46.709Z",
+  "description": "Run code on Databricks compute now and manage that compute. Use when the user wants to run code and see its result: local PySpark code with Databricks Connect (serverless or a cluster), a one-off script or notebook run on serverless compute (`databricks jobs submit`, not a saved job), or Python/Scala/SQL/R commands on an interactive cluster; and to create, resize, start, stop or delete clusters and SQL warehouses. For a saved job or pipeline that is created, deployed or scheduled, use databricks-jobs or databricks-pipelines, and databricks-serverless for its compute. To only set up a local Python environment, use databricks-setup-local."
+}
